@@ -42,9 +42,6 @@ I maintain a collection of open-source educational projects focused on making la
 | 🇧🇷 Learning Portuguese | Portuguese | [![Website](https://img.shields.io/badge/Website-0D76A8?style=flat&logo=googlechrome&logoColor=white)](https://portugues.jpromano.net/) | [![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat&logo=github&logoColor=white)](https://github.com/jpromanonet/aprendiendoportugues) |
 | 🏴󠁧󠁢󠁥󠁮󠁧󠁿 Learning English | English | [![Website](https://img.shields.io/badge/Website-0D76A8?style=flat&logo=googlechrome&logoColor=white)](https://ingles.jpromano.net/) | [![GitHub](https://img.shields.io/badge/GitHub-24292e?style=flat&logo=github&logoColor=white)](https://github.com/jpromanonet/aprendiendoingles) |
 
-## 🏆 My github rank in Argentina?
-:zap: [![Github Rank](https://user-badge.committers.top/argentina_private/jpromanonet.svg)](https://user-badge.committers.top/argentina_private/jpromanonet)
-
 ## 💼 Skills
 
 ![](https://img.shields.io/badge/Code-React-informational?style=flat&logo=react&logoColor=white&color=4AB197)
